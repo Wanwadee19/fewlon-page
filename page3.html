@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าถัดไป - เติมกำลังใจ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <style>
+        /* ********** สไตล์สำหรับหัวใจโต ๆ ********** */
+        .big-heart {
+            font-size: 80px; /* ปรับขนาดตัวอักษรให้ใหญ่มาก */
+            margin-bottom: 20px;
+            display: block; /* ให้หัวใจอยู่ตรงกลาง */
+            line-height: 1;
+        }
+        /* ************************************ */
+
+        /* ตั้งค่าพื้นฐาน */
+        body {
+            background-color: #f0f0f0; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* กรอบหลัก (คงสไตล์เดิม) */
+        .container {
+            background-color: #ffffff;
+            border: 2px solid #52666a; 
+            border-radius: 15px;
+            padding: 30px; 
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 80%; /* กำหนดความกว้าง */
+            max-width: 500px; /* ความกว้างสูงสุด */
+            z-index: 10; /* ให้กรอบอยู่เหนือพลุ */
+            position: relative;
+        }
+        
+        /* *************** ส่วนการแสดงผลรูปภาพ *************** */
+        .image-display {
+            padding: 0;
+            margin-top: 20px;
+            margin-bottom: 20px; 
+            text-align: center;
+        }
+
+        /* สไตล์สำหรับรูปภาพที่แสดงจริง */
+        .container img {
+            max-width: 100%; 
+            height: auto;    
+            width: auto;     
+            border-radius: 8px; 
+            display: block; 
+            margin: 0 auto; 
+        }
+        /* ************************************************************ */
+
+        /* ปุ่ม (ปุ่มกลับหน้าหลัก) */
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #52666a;
+            color: white;
+            transition: background-color 0.3s;
+        }
+        
+        .btn i {
+            font-size: 20px;
+        }
+
+        .btn:hover {
+            background-color: #3e5155;
+        }
+        
+        h2 {
+            color: #333;
+            margin-top: 0; 
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body onload="launchConfetti()">
+    <div class="container">
+        
+        <span class="big-heart">💖</span> 
+        
+        <h2>เติม fewlon จะได้มีกำลังใจทำวิจัย</h2> 
+        
+        <div class="image-display">
+             <img src="2-Photoroom.png" alt="fewlon">
+        </div>
+        
+        <button class="btn" onclick="window.location.href='index.html'">
+            <i class="fa-solid fa-house"></i> 
+        </button>
+    </div>
+
+    <script>
+        function launchConfetti() {
+            // ยิงพลุจากกึ่งกลางหน้าจอ
+            confetti({
+                particleCount: 150, // จำนวนพลุ
+                spread: 90,         // การกระจายตัว
+                origin: { y: 0.6 } // ตำแหน่งเริ่มต้น (กลางจอ, ค่อนไปด้านบนเล็กน้อย)
+            });
+            
+            // ยิงพลุรอบที่สองหลังจากนั้น 0.5 วินาที เพื่อให้ดูอลังการขึ้น
+            setTimeout(function() {
+                confetti({
+                    particleCount: 100,
+                    spread: 70,
+                    angle: 90,
+                    origin: { x: 0.5, y: 0.6 }
+                });
+            }, 500); 
+        }
+    </script>
+    </body>
+</html>

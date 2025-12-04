@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าแรกสุดคิ้วท์</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* (CSS ส่วนนี้คงเดิมตามที่คุณให้มา) */
+        body {
+            /* พื้นหลังสีเทาอ่อน */
+            background-color: #f0f0f0; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* กรอบหลัก */
+        .container {
+            /* กรอบสีเหลี่ยมขอบมน */
+            background-color: #ffffff;
+            border: 2px solid #52666a; /* ขอบสีเทาเข้ม */
+            border-radius: 15px;
+            padding: 100px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        /* ปุ่ม */
+        .button-group {
+            display: flex;
+            gap: 20px; /* ระยะห่างระหว่างปุ่ม */
+            margin-top: 20px;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.1s;
+            color: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1; /* ทำให้ปุ่มขยายเท่ากัน */
+        }
+
+        /* ปุ่มที่ 1: สีฟ้าอ่อน */
+        .btn-blue {
+            background-color: #b3e5fc;
+        }
+
+        /* ปุ่มที่ 2: สีเขียวอ่อน */
+        .btn-green {
+            background-color: #c8e6c9;
+        }
+
+        /* ไอคอน */
+        .btn i {
+            margin-right: 10px;
+            font-size: 24px;
+        }
+
+        /* เอฟเฟกต์เมื่อโฮเวอร์ */
+        .btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        /* ข้อความในกรอบ */
+        h2 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        /* (fa-jelly และ fa-heart ใน Font Awesome Free อาจไม่ขึ้นนะครับ แต่ผมคงไว้ให้) */
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Fewlon</h2>
+        <i class="fa-solid fa-heart"></i> <div class="button-group">
+            <button class="btn btn-blue" onclick="window.location.href='page2.html'">
+                <i class="fa-solid fa-cat"></i> 
+                1
+            </button>
+
+            <button class="btn btn-green" onclick="window.location.href='page3.html'">
+                <i class="fa-solid fa-cat"></i>
+                2
+            </button>
+        </div>
+    </div>
+</body>
+</html>
